@@ -47,6 +47,16 @@ object RpcDiagnosticRendererFactory : BaseDiagnosticRendererFactory() {
             factory = FirRpcDiagnostics.TYPE_PARAMETERS_IN_RPC_INTERFACE,
             message = "Type parameters are not allowed in @Rpc interfaces.",
         )
+
+        map.put(
+            factory = FirRpcDiagnostics.NON_SERIALIZABLE_PARAMETER,
+            message = "Non serializable parameters are not allowed in @Rpc interfaces.",
+        )
+
+        map.put(
+            factory = FirRpcDiagnostics.NO_SERIALIZABLE_RETURN_TYPE,
+            message = "Non serializable return type is not allowed in @Rpc interfaces.",
+        )
     }
 }
 
